@@ -20,14 +20,15 @@ Liste fermée :
 - complément : notes complémentaires. Elles n'ont pas valeur de définition mais viennent la compléter.
 
 ## Notices texte
-- Les objets BHP sont définis par des notices qui peuvent être de plusieurs types : notices, notices web, compléments et notes.
+- Les objets BHP sont définis par des notices (appelées "Propriétés texte") qui peuvent être de plusieurs types : notices, notices web, compléments et notes.
 - cf. [#162](https://github.com/Semantic-Data-for-Humanities/Alignement_symogih.org/issues/162)
 
-- Alignement GV :
-  - notice web ou notice : `[objet]_text_property.property_type` = notice_web OR notice -> PeIt [geov:P18 has definition](https://ontome.net/property/1762) [geov:C19 Definition](https://ontome.net/class/899) = `[objet]_text_property.text`
-  - complément : `[objet]_text_property.property_type` = complément -> PeIt [geov:P18 has definition](https://ontome.net/property/1762) [geov:C19 Definition](https://ontome.net/class/899) = `[objet]_text_property.text` à faire précéder de "[complément] "
-  - notes : PeIt [geov:P18 has definition](https://ontome.net/property/1762) [geov:C19 Definition](https://ontome.net/class/899) = `[objet].notes` à faire précéder de "[notes] "
-- Langue : `[object].text_property.lang_iso_code` [défaut fra]
+- Alignement :
+  - notice web ou notice : if `[objet]_text_property.property_type` = notice_web OR notice -> crm:E1 [crm:P129 is subject of](https://ontome.net/property/117) crm:E33 [crm:P2 has type](https://ontome.net/ontology/p2) "Notice"
+  - complément : if `[objet]_text_property.property_type` = complément -> crm:E1 [crm:P129 is subject of](https://ontome.net/property/117) crm:E33 [crm:P2 has type](https://ontome.net/ontology/p2) "Complément"
+  - notes : if exists `[objet].notes` -> crm:E1 [crm:P129 is subject of](https://ontome.net/property/117) crm:E33 [crm:P2 has type](https://ontome.net/ontology/p2) "Notes"
+  - contenu de la propriété texte : crm:E33 [crm:P190 has symbolic content](https://ontome.net/ontology/p1916) crm:E62 ; crm:E62 = `[objet]_text_property.text`
+  - langue : crm:E33 [crm:P72 has language](https://ontome.net/ontology/p63) crm:E56 ; crm:E56 = `[object].text_property.lang_iso_code` [défaut fra]
 
 ## Notices d'autorité
 - Propriété : [crm-sup:P8 same as URI](https://ontome.net/property/1943) (cf. [#162](https://github.com/Semantic-Data-for-Humanities/Alignement_symogih.org/issues/162))
