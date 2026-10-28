@@ -28,7 +28,7 @@ Liste fermée :
   - complément : if `[objet]_text_property.property_type` = complément -> crm:E1 [crm:P129 is subject of](https://ontome.net/property/117) crm:E33 [crm:P2 has type](https://ontome.net/ontology/p2) "Complément"
   - notes : if exists `[objet].notes` -> crm:E1 [crm:P129 is subject of](https://ontome.net/property/117) crm:E33 [crm:P2 has type](https://ontome.net/ontology/p2) "Notes"
   - contenu de la propriété texte : crm:E33 [crm:P190 has symbolic content](https://ontome.net/ontology/p1916) crm:E62 ; crm:E62 = `[objet]_text_property.text`
-  - langue : crm:E33 [crm:P72 has language](https://ontome.net/ontology/p63) crm:E56 ; crm:E56 = `[object].text_property.lang_iso_code` [défaut fra] (cf. #6 )
+  - langue : crm:E33 [crm:P72 has language](https://ontome.net/ontology/p63) crm:E56 ; crm:E56 = `[object].text_property.lang_iso_code` [défaut fra] (cf. [#6](https://github.com/lod4hss-projects/Migration-BHP-to-RDF/issues/6))
 
 ## Notices d'autorité
 - Propriété : [crm-sup:P8 same as URI](https://ontome.net/property/1943) (cf. [#162](https://github.com/Semantic-Data-for-Humanities/Alignement_symogih.org/issues/162))
