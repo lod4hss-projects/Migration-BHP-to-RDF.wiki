@@ -39,6 +39,7 @@ Liste fermée :
     - `documentation.identifier` = l'identifiant dans le système d'autorité
     - `resource_adress_concatenation.fk_digital_object` = `documentation.fk_documenting_entity` [moins DiOb...]
     - `resource_adress_concatenation.fk_resource_address` = `resource_adress.pk_ressource_adress`
+    - 'resource_adress.uri' = adresse du nom de domaine de l'URI
 
 ## Compléments sur les dates
 
