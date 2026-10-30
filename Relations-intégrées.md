@@ -31,7 +31,7 @@ Liste fermée :
   - langue : crm:E33 [crm:P72 has language](https://ontome.net/ontology/p63) crm:E56 ; crm:E56 = `[object].text_property.lang_iso_code` [défaut fra] (cf. [#6](https://github.com/lod4hss-projects/Migration-BHP-to-RDF/issues/6))
 
 ## Notices d'autorité
-- Propriété : [crm-sup:P8 same as URI](https://ontome.net/property/1943) (cf. [#162](https://github.com/Semantic-Data-for-Humanities/Alignement_symogih.org/issues/162))
+- Propriété : [crm-sup:P8 same as URI](https://ontome.net/property/1943) (cf. [#162](https://github.com/lod4hss-projects/Alignement_symogih.org/issues/162))
 - URI C30 de l'autorité : concaténation de `resource_address.uri` et `documentation.identifier`
   - Avec :
     - `documentation.fk_documented_object` = objet de départ
@@ -156,7 +156,7 @@ En cas d'absence de type, on considère qu'il s'agit d'un "Nom".
   - Commentaire sur la date de fin : `[object].name.comment_end_year` -> [sdh:C38 Person Appellation in a Language](https://ontome.net/class/868) OU [sdh:C11 Appellation in a Language](https://ontome.net/class/365) [geov:P19 has comment](https://ontome.net/property/1763) [geov:C20 Comment](https://ontome.net/class/900) [`[object].name.comment_end_year`] [geov:P22 has comment type](https://ontome.net/property/1866) "Commentaire sur la date de fin" (id GV 8257290).
 
 ## Association à un projet
-- cf. Semantic-Data-for-Humanities/Alignement_symogih.org#176
+- cf. (cf. [#176](https://github.com/lod4hss-projects/Alignement_symogih.org/issues/176))
 - `associate_project.fk_collective_actor` [`associate_project.fk_object` = `actor.concat_actr`]
 
 ### Règles d'association
