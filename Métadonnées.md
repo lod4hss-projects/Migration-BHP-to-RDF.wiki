@@ -110,3 +110,9 @@ flowchart LR
 |21341|Recensement forestier de Despine|
 |21357|Cimetières et sépultures en France|
 |21753|Les représentations iconographiques des territoires de montagne aux XVIe et XVIIe siècles|
+
+## URI symogih.org
+[#195](https://github.com/lod4hss-projects/Alignement_symogih.org/issues/195)
+
+- BHP : https://symogih.org/resource/identifiant_alphanumérique (Actr125, AbOb12, Info12589, etc.)
+- RDF : crm:E1 CRM Entity owl:sameAs
