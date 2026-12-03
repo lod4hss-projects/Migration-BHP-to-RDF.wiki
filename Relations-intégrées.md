@@ -158,7 +158,7 @@ En cas d'absence de type, on considère qu'il s'agit d'un "Nom".
 ## Association à un projet
 
 - BHP : `associate_project.fk_collective_actor` [`associate_project.fk_object` = `actor.concat_actr`]
-- RDF : crm:E1 CIDOC CRM Entity prov:wasAttributedTo crm:E74 Group
+- RDF : crm:E1 CRM Entity _prov:wasAttributedTo_ crm:E74 Group
 
 ### Issues
 - [#176](https://github.com/lod4hss-projects/Alignement_symogih.org/issues/176)
