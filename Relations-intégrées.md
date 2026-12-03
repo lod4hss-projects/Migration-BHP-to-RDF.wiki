@@ -160,8 +160,45 @@ En cas d'absence de type, on considère qu'il s'agit d'un "Nom".
 - `associate_project.fk_collective_actor` [`associate_project.fk_object` = `actor.concat_actr`]
 
 ### Règles d'association
+```mermaid
+flowchart LR
+    n0(["Entité symogih"])
+    n1{"L'entité est-elle déjà<br/>associée au projet<br/>dans le graphe ?"}
+    n2["Associer<br/>l'entité temporelle et<br/>toutes ses entités liées."]
+    n3{"L'entité symogih est-elle<br/>liée à une entité temporelle<br/>non associée ?"}
+    n4["Associer l'entité<br/>persistante liée."]
+    n5{"L'entité symogih est-elle<br/>liée à une entité persistante<br/>non associée ?"}
+    n6["STOP"]
+    n7{"Une des entités liées<br/>est-elle une<br/>entité temporelle ?"}
+    n8["Associer l'entité<br/>au projet dans le graphe."]
 
-[[https://github.com/geovistory/symogih/blob/master/documentation/AssociationProjet.png|alt=Schéma d'association d'une entité à un projet]]
+    n0 --> n1
+    n1 -- oui --> n3
+    n3 -- oui --> n2
+    n5 -- oui --> n4
+    n4 --> n6
+    n5 -- non --> n6
+    n8 --> n3
+    n2 --> n7
+    n7 -- oui --> n3
+    n1 -- non --> n8
+    n7 -- non --> n5
+    n3 -- non --> n5
+
+    linkStyle 0,4,6 stroke:#000080,color:#000080
+    linkStyle 1,2,3,7 stroke:#008000,color:#008000
+    linkStyle 5,8,9,10,11 stroke:#993300,color:#993300
+
+    style n0 fill:#99CCFF,stroke:#000000,stroke-width:1px,color:#000000
+    style n1 fill:#C0C0C0,stroke:#000000,stroke-width:1px,color:#000000
+    style n2 fill:#FFFF99,stroke:#000000,stroke-width:1px,color:#000000
+    style n3 fill:#C0C0C0,stroke:#000000,stroke-width:1px,color:#000000
+    style n4 fill:#FFFF99,stroke:#000000,stroke-width:1px,color:#000000
+    style n5 fill:#C0C0C0,stroke:#000000,stroke-width:1px,color:#000000
+    style n6 fill:#FF9999,stroke:#000000,stroke-width:1px,color:#000000
+    style n7 fill:#C0C0C0,stroke:#000000,stroke-width:1px,color:#000000
+    style n8 fill:#FFFF99,stroke:#000000,stroke-width:1px,color:#000000
+```
 
 ### Projets symogih.org
 
@@ -196,14 +233,3 @@ En cas d'absence de type, on considère qu'il s'agit d'un "Nom".
 * 21341	"Recensement forestier de Despine"
 * 21357	"Cimetières et sépultures en France"
 * 21753	"Les représentations iconographiques des territoires de montagne aux XVIe et XVIIe siècles"
-
-### Projets Geovistory
-
-* 6857901 symogih
-* 7918384 Siprojuris
-* 1483135 GV Academic Education & Careers (Community Project)
-* 801348 Monastica
-* 8381499 Établissements d'enseignement technique
-* 373987 Espace intellectuel
-* 8989741 Scholasticon
-* 11033927 Sippaf
