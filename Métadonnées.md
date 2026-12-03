@@ -1,3 +1,13 @@
+Ticket général : https://github.com/lod4hss-projects/Migration-BHP-to-RDF/issues/8
+
+# Créateur
+
+- BHP : `creator` (dans toutes les tables)
+- RDF : crm:E1 CRM Entity _pav:Created by_ dcterms:creator
+
+## Issues
+- [#193](https://github.com/lod4hss-projects/Alignement_symogih.org/issues/193)
+
 # Association à un projet
 
 - BHP : `associate_project.fk_collective_actor` [`associate_project.fk_object` = `actor.concat_actr`]
@@ -5,7 +15,6 @@
 
 ## Issues
 - [#176](https://github.com/lod4hss-projects/Alignement_symogih.org/issues/176)
-- [#8](https://github.com/lod4hss-projects/Migration-BHP-to-RDF/issues/8)
 
 ## Règles d'association
 ```mermaid
