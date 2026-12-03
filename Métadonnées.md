@@ -1,34 +1,38 @@
 Ticket général : https://github.com/lod4hss-projects/Migration-BHP-to-RDF/issues/8
 
 ## Créateur
+[#193](https://github.com/lod4hss-projects/Alignement_symogih.org/issues/193)
 
-- BHP : `creator` (dans toutes les tables)
+- BHP : `creator` (dans toutes les tables) [`creator` = `admin_users.pk_user`]
 - RDF : crm:E1 CRM Entity _pav:Created by_ crm:E51 Person
-
-### Issues
-- [#193](https://github.com/lod4hss-projects/Alignement_symogih.org/issues/193)
 
 ### Utilisateurs symogih.org
 
 - `admin_users`
 
-Pour respecter la protection des données personnelles, nous pourrions nous limiter à n'identifier les utilisateurs que par leur pk_user.
+Pour respecter la protection des données personnelles, il est recommandé de se limiter à n'identifier les utilisateurs que par leur pk_user.
 
 ## Date de création
 
 - BHP : `creation_time` (dans toutes les tables)
 - RDF : crm:E1 CRM Entity _pav:Created on_ crm:E61 Time
 
-### Issues
-- [#193](https://github.com/lod4hss-projects/Alignement_symogih.org/issues/193)
+## Dernier modificateur
+[#194](https://github.com/lod4hss-projects/Alignement_symogih.org/issues/194)
+
+- BHP : `modifier` (dans toutes les tables) [`modifier` = `admin_users.pk_user`]
+- RDF : crm:E1 CRM Entity _pav:Contributed by_ crm:E51 Person
+
+## Dernière date de modification
+
+- BHP : `creation_time` (dans toutes les tables)
+- RDF : crm:E1 CRM Entity _pav:Last updated on_ crm:E61 Time
 
 ## Association à un projet
+[#176](https://github.com/lod4hss-projects/Alignement_symogih.org/issues/176)
 
 - BHP : `associate_project.fk_collective_actor` [`associate_project.fk_object` = `actor.concat_actr`]
 - RDF : crm:E1 CRM Entity _prov:wasAttributedTo_ crm:E74 Group
-
-### Issues
-- [#176](https://github.com/lod4hss-projects/Alignement_symogih.org/issues/176)
 
 ### Règles d'association
 ```mermaid
