@@ -156,8 +156,12 @@ En cas d'absence de type, on considère qu'il s'agit d'un "Nom".
   - Commentaire sur la date de fin : `[object].name.comment_end_year` -> [sdh:C38 Person Appellation in a Language](https://ontome.net/class/868) OU [sdh:C11 Appellation in a Language](https://ontome.net/class/365) [geov:P19 has comment](https://ontome.net/property/1763) [geov:C20 Comment](https://ontome.net/class/900) [`[object].name.comment_end_year`] [geov:P22 has comment type](https://ontome.net/property/1866) "Commentaire sur la date de fin" (id GV 8257290).
 
 ## Association à un projet
-- cf. (cf. [#176](https://github.com/lod4hss-projects/Alignement_symogih.org/issues/176))
-- `associate_project.fk_collective_actor` [`associate_project.fk_object` = `actor.concat_actr`]
+
+- BHP : `associate_project.fk_collective_actor` [`associate_project.fk_object` = `actor.concat_actr`]
+
+### Issues
+- [#176](https://github.com/lod4hss-projects/Alignement_symogih.org/issues/176)
+- [#8](https://github.com/lod4hss-projects/Migration-BHP-to-RDF/issues/8)
 
 ### Règles d'association
 ```mermaid
