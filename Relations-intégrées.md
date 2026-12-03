@@ -202,34 +202,36 @@ flowchart LR
 
 ### Projets symogih.org
 
-* 12114	"Tiers-Ordre régulier de Saint-François"
-* 12781	"Sippaf"
-* 12782	"Scholasticon"
-* 13250	"Mosare"
-* 13683	"Arrash"
-* 13691	"Couvent Saint Louis"
-* 14136	"Evolution historique des territoires"
-* 14158	"Histoire intellectuelle dans l'Europe moderne"
-* 14411	"Privilèges (projet ANR)"
-* 14545	"Géocatalogue Géo-larhra"
-* 14632	"Livres de piété"
-* 14638	"SIG Avesnois -CR du Nord-Pas-de-Calais"
-* 14662	"Pôle histoire numérique (LARHRA)"
-* 14679	"Groupe du Pôle Histoire Numérique sur le Web de données [à identifier]"
-* 14698	"Monastica"
-* 14829	"Edition du journal de Léonard Michon (1715-1743)"
-* 14841	"Siprojuris"
-* 15644	"Projet correspondance Déléage (1914-1918)"
-* 15646	"LODOCAT"
-* 15753	"Society Religion Science (SRS). Digital intellectual history"
-* 15788	"""Zone"" de Paris"
-* 15789	"Etablissements d'enseignement technique"
-* 15912	"Réfugiés huguenots du Dauphiné"
-* 15960	"Correspondance de Jacob Spon (1647-1685)"
-* 16631	"Récits d'émigration du clergé français "
-* 16959	"Réformation et votation"
-* 20890	"Thèse forêts et sociétés"
-* 21223	"Phonobase"
-* 21341	"Recensement forestier de Despine"
-* 21357	"Cimetières et sépultures en France"
-* 21753	"Les représentations iconographiques des territoires de montagne aux XVIe et XVIIe siècles"
+|pk_collective_actor|concat_standard_name|
+|--|--|
+|12114|Tiers-Ordre régulier de Saint-François|
+|12781|Sippaf|
+|12782|Scholasticon|
+|13250|Mosare|
+|13683|Arrash|
+|13691|Couvent Saint Louis|
+|14136|Evolution historique des territoires|
+|14158|Histoire intellectuelle dans l'Europe moderne|
+|14411|Privilèges (projet ANR)|
+|14545|Géocatalogue Géo-larhra|
+|14632|Livres de piété|
+|14638|SIG Avesnois -CR du Nord-Pas-de-Calais|
+|14662|Pôle histoire numérique (LARHRA)|
+|14679|Groupe du Pôle Histoire Numérique sur le Web de données [à identifier]|
+|14698|Monastica|
+|14829|Edition du journal de Léonard Michon (1715-1743)|
+|14841|Siprojuris|
+|15644|Projet correspondance Déléage (1914-1918)|
+|15646|LODOCAT|
+|15753|Society Religion Science (SRS). Digital intellectual history|
+|15788|"Zone" de Paris|
+|15789|Etablissements d'enseignement technique|
+|15912|Réfugiés huguenots du Dauphiné|
+|15960|Correspondance de Jacob Spon (1647-1685)|
+|16631|Récits d'émigration du clergé français|
+|16959|Réformation et votation|
+|20890|Thèse forêts et sociétés|
+|21223|Phonobase|
+|21341|Recensement forestier de Despine|
+|21357|Cimetières et sépultures en France|
+|21753|Les représentations iconographiques des territoires de montagne aux XVIe et XVIIe siècles|
