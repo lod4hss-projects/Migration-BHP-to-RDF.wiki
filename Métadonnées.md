@@ -1,13 +1,13 @@
-## Association à un projet
+# Association à un projet
 
 - BHP : `associate_project.fk_collective_actor` [`associate_project.fk_object` = `actor.concat_actr`]
 - RDF : crm:E1 CRM Entity _prov:wasAttributedTo_ crm:E74 Group
 
-### Issues
+## Issues
 - [#176](https://github.com/lod4hss-projects/Alignement_symogih.org/issues/176)
 - [#8](https://github.com/lod4hss-projects/Migration-BHP-to-RDF/issues/8)
 
-### Règles d'association
+## Règles d'association
 ```mermaid
 flowchart LR
     n0(["Entité symogih"])
@@ -48,7 +48,7 @@ flowchart LR
     style n8 fill:#FFFF99,stroke:#000000,stroke-width:1px,color:#000000
 ```
 
-### Projets symogih.org
+## Projets symogih.org
 
 |`collective_actor.pk_collective_actor`|`collective_actor.concat_standard_name`|
 |--|--|
