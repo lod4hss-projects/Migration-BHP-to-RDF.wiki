@@ -115,4 +115,4 @@ flowchart LR
 [#195](https://github.com/lod4hss-projects/Alignement_symogih.org/issues/195)
 
 - BHP : https://symogih.org/resource/identifiant_alphanumérique (Actr125, AbOb12, Info12589, etc.)
-- RDF : crm:E1 CRM Entity owl:sameAs
+- RDF : crm:E1 CRM Entity _owl:sameAs_ https://symogih.org/resource/identifiant_alphanumérique
