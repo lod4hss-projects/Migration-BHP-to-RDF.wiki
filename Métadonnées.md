@@ -3,7 +3,21 @@ Ticket général : https://github.com/lod4hss-projects/Migration-BHP-to-RDF/issu
 ## Créateur
 
 - BHP : `creator` (dans toutes les tables)
-- RDF : crm:E1 CRM Entity _pav:Created by_ dcterms:creator
+- RDF : crm:E1 CRM Entity _pav:Created by_ crm:E51 Person
+
+### Issues
+- [#193](https://github.com/lod4hss-projects/Alignement_symogih.org/issues/193)
+
+### Utilisateurs symogih.org
+
+- `admin_users`
+
+Pour respecter la protection des données personnelles, nous pourrions nous limiter à n'identifier les utilisateurs que par leur pk_user.
+
+## Date de création
+
+- BHP : `creation_time` (dans toutes les tables)
+- RDF : crm:E1 CRM Entity _pav:Created on_ crm:E61 Time
 
 ### Issues
 - [#193](https://github.com/lod4hss-projects/Alignement_symogih.org/issues/193)
